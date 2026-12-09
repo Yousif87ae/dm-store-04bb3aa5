@@ -1,15 +1,15 @@
 {
   "store": "Open Source Store",
-  "updated": "2026-09-25",
+  "updated": "2026-12-09",
   "store_app": {
     "name": "المتجر مفتوح المصدر",
     "version": "1.0",
-    "versionDate": "2026-09-25",
+    "versionDate": "2026-12-09",
     "ipa": "https://github.com/Yousif87ae/dm-store-04bb3aa5/releases/download/v1.0.2/OpenSourceStore.ipa",
-    "size": 10919495,
-    "notes_ar": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل.",
-    "notes_en": "• App signing now gets the full term from Apple — no short days from a stale profile.\n• Silent renewal reports its state: if it stops, it names the reason and notifies you.\n• The build number is stamped at every build, so you know which version you have.",
-    "build": "20260925143337",
+    "size": 11119849,
+    "notes_ar": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته.",
+    "notes_en": "• Instagram at top quality: reels now download in 1080p instead of 720p whenever Instagram offers it.\n• Built-in smart converter: merges picture and sound and converts the codec automatically, so the final file plays with no manual steps.\n• If the high-quality path is unavailable, the file downloads in 720p instead of failing.\n• Snapchat fixed: Spotlight downloads work again after Snapchat changed its page structure.",
+    "build": "20261209181616",
     "shortVersion": "1.0"
   },
   "seed_planter": {
@@ -24,30 +24,30 @@
   "apps": [
     {
       "android": {
-        "versionCode": 26091601,
+        "versionCode": 26120901,
         "version": "1.0",
         "url": "https://github.com/Yousif87ae/dm-store-04bb3aa5/releases/download/v1.0.2/DownloadManager-android.apk",
-        "notes_ar": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل.",
-        "notes_en": "• App signing now gets the full term from Apple — no short days from a stale profile.\n• Silent renewal reports its state: if it stops, it names the reason and notifies you.\n• The build number is stamped at every build, so you know which version you have.",
-        "size": 24585272,
-        "versionDate": "2026-09-25",
-        "notes": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل."
+        "notes_ar": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته.",
+        "notes_en": "• Instagram at top quality: reels now download in 1080p instead of 720p whenever Instagram offers it.\n• Built-in smart converter: merges picture and sound and converts the codec automatically, so the final file plays with no manual steps.\n• If the high-quality path is unavailable, the file downloads in 720p instead of failing.\n• Snapchat fixed: Spotlight downloads work again after Snapchat changed its page structure.",
+        "size": 26763039,
+        "versionDate": "2026-12-09",
+        "notes": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته."
       },
       "mac": {
         "version": "1.0",
-        "build": "20260916212851",
+        "build": "20261209072241",
         "url": "https://github.com/Yousif87ae/dm-store-04bb3aa5/releases/download/v1.0.2/MacDownloadManager.dmg",
-        "notes_ar": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل.",
-        "notes_en": "• App signing now gets the full term from Apple — no short days from a stale profile.\n• Silent renewal reports its state: if it stops, it names the reason and notifies you.\n• The build number is stamped at every build, so you know which version you have.",
-        "versionDate": "2026-09-25"
+        "notes_ar": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته.",
+        "notes_en": "• Instagram at top quality: reels now download in 1080p instead of 720p whenever Instagram offers it.\n• Built-in smart converter: merges picture and sound and converts the codec automatically, so the final file plays with no manual steps.\n• If the high-quality path is unavailable, the file downloads in 720p instead of failing.\n• Snapchat fixed: Spotlight downloads work again after Snapchat changed its page structure.",
+        "versionDate": "2026-12-09"
       },
       "ios": {
         "version": "1.0",
         "ipa": "https://github.com/Yousif87ae/dm-store-04bb3aa5/releases/download/v1.0.2/DownloadManager-ios-unsigned.ipa",
-        "notes_ar": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل.",
-        "notes_en": "• App signing now gets the full term from Apple — no short days from a stale profile.\n• Silent renewal reports its state: if it stops, it names the reason and notifies you.\n• The build number is stamped at every build, so you know which version you have.",
-        "build": "20260920010600",
-        "versionDate": "2026-09-25",
+        "notes_ar": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته.",
+        "notes_en": "• Instagram at top quality: reels now download in 1080p instead of 720p whenever Instagram offers it.\n• Built-in smart converter: merges picture and sound and converts the codec automatically, so the final file plays with no manual steps.\n• If the high-quality path is unavailable, the file downloads in 720p instead of failing.\n• Snapchat fixed: Spotlight downloads work again after Snapchat changed its page structure.",
+        "build": "20261209071425",
+        "versionDate": "2026-12-09",
         "size": 4763601
       },
       "id": "com.macdownloadmanager.remote",
@@ -56,12 +56,12 @@
       "developer": "Yousif · Open Source Store",
       "version": "1.0",
       "uses_engine": true,
-      "notes_ar": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل.",
-      "notes_en": "• App signing now gets the full term from Apple — no short days from a stale profile.\n• Silent renewal reports its state: if it stops, it names the reason and notifies you.\n• The build number is stamped at every build, so you know which version you have.",
+      "notes_ar": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته.",
+      "notes_en": "• Instagram at top quality: reels now download in 1080p instead of 720p whenever Instagram offers it.\n• Built-in smart converter: merges picture and sound and converts the codec automatically, so the final file plays with no manual steps.\n• If the high-quality path is unavailable, the file downloads in 720p instead of failing.\n• Snapchat fixed: Spotlight downloads work again after Snapchat changed its page structure.",
       "bundle_id": "com.macdownloadmanager.remote",
       "scheme": "mdmremote",
       "icon": "https://raw.githubusercontent.com/Yousif87ae/dm-store-04bb3aa5/main/icon.png",
-      "versionDate": "2026-09-25"
+      "versionDate": "2026-12-09"
     },
     {
       "id": "com.ahmad.smartfilescanner",
@@ -92,17 +92,17 @@
     }
   ],
   "ios": {
-    "build": "20260920010600",
+    "build": "20261209071425",
     "version": "1.0"
   },
   "android": {
-    "versionCode": 26091601,
+    "versionCode": 26120901,
     "version": "1.0",
-    "versionDate": "2026-09-25",
+    "versionDate": "2026-12-09",
     "url": "https://github.com/Yousif87ae/dm-store-04bb3aa5/releases/download/v1.0.2/DownloadManager-android.apk",
-    "size": 24585272,
-    "notes_ar": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل.",
-    "notes_en": "• App signing now gets the full term from Apple — no short days from a stale profile.\n• Silent renewal reports its state: if it stops, it names the reason and notifies you.\n• The build number is stamped at every build, so you know which version you have.",
-    "notes": "• توقيعُ التطبيقاتِ يمنحُ الآن المدّةَ الكاملةَ من آبل — لا أيّاماً منقوصةً بسببِ ملفٍّ قديم.\n• التجديدُ الصامتُ يقولُ حالَه: إن توقّفَ، يُسمّي السببَ ويُشعِرُك — لا توقّفٌ خفيّ.\n• رقمُ البناءِ يُختَمُ عندَ كلِّ بناء، فتعرفُ أيَّ نسخةٍ تحمل."
+    "size": 26763039,
+    "notes_ar": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته.",
+    "notes_en": "• Instagram at top quality: reels now download in 1080p instead of 720p whenever Instagram offers it.\n• Built-in smart converter: merges picture and sound and converts the codec automatically, so the final file plays with no manual steps.\n• If the high-quality path is unavailable, the file downloads in 720p instead of failing.\n• Snapchat fixed: Spotlight downloads work again after Snapchat changed its page structure.",
+    "notes": "• إنستجرام بأعلى دقّة: الريل ينزل الآن 1080p بدل 720p حين يوفّرها إنستجرام.\n• مكتبة تحويل ذكية مدمجة: تدمج الصورة والصوت وتحوّل الترميز آلياً، فيخرج الملف النهائي جاهزاً للتشغيل بلا أيّ تدخّل.\n• إن تعذّر مسار الدقّة العليا ينزل الملف بدقّة 720p بدل أن يفشل التنزيل.\n• إصلاح سناب شات: عاد تنزيل مقاطع سبوتلايت بعد أن غيّر سناب بنية صفحته."
   }
 }
